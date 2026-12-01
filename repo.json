@@ -1,0 +1,57 @@
+{
+  "repo": "ASUS-VivoBook-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Laptop",
+  "display_name": "ASUS VivoBook AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS VivoBook AMD (5 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "amd",
+    "asus",
+    "vivobook"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/AMD/ASUS/VivoBook/16X M1603QA",
+      "slug": "asus-vivobook-16x-m1603qa-efi",
+      "title_en": "ASUS VivoBook 16X M1603QA",
+      "folder": "ASUS-VivoBook-16X-M1603QA",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/ASUS/VivoBook/M413IA EK480T",
+      "slug": "asus-vivobook-m413ia-efi",
+      "title_en": "ASUS VivoBook M413IA",
+      "folder": "ASUS-VivoBook-M413IA",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/ASUS/VivoBook/Pro 14X M7400QC_QE OLED",
+      "slug": "asus-vivobook-pro-14x-m7400qc-efi",
+      "title_en": "ASUS VivoBook Pro 14X M7400QC",
+      "folder": "ASUS-VivoBook-Pro-14X-M7400QC",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/ASUS/VivoBook/X412DA_V4000DA",
+      "slug": "asus-vivobook-x412da-v4000da-efi",
+      "title_en": "ASUS VivoBook X412DA V4000DA Ryzen",
+      "folder": "ASUS-VivoBook-X412DA-V4000DA-Ryzen",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/ASUS/VivoBook/M513_X513UA_M5100UA_无畏2",
+      "slug": "asus-vivobook-x513ua-efi",
+      "title_en": "ASUS VivoBook X513UA",
+      "folder": "ASUS-VivoBook-X513UA",
+      "version": "1.0.8"
+    }
+  ]
+}
