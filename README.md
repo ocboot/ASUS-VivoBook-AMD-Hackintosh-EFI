@@ -17,11 +17,11 @@
 
 ## Supported Models
 
-- **ASUS VivoBook 16X M1603QA** — [EFI Download](https://github.com/ocboot/ASUS-VivoBook-AMD-Hackintosh-EFI/releases/download/latest/ASUS-VivoBook-16X-M1603QA-EFI.7z) · [Details](https://ocboot.com/asus-vivobook-16x-m1603qa-efi/)
-- **ASUS VivoBook M413IA** — [EFI Download](https://github.com/ocboot/ASUS-VivoBook-AMD-Hackintosh-EFI/releases/download/latest/ASUS-VivoBook-M413IA-EFI.7z) · [Details](https://ocboot.com/asus-vivobook-m413ia-efi/)
-- **ASUS VivoBook Pro 14X M7400QC** — [EFI Download](https://github.com/ocboot/ASUS-VivoBook-AMD-Hackintosh-EFI/releases/download/latest/ASUS-VivoBook-Pro-14X-M7400QC-EFI.7z) · [Details](https://ocboot.com/asus-vivobook-pro-14x-m7400qc-efi/)
-- **ASUS VivoBook X412DA V4000DA Ryzen** — [EFI Download](https://github.com/ocboot/ASUS-VivoBook-AMD-Hackintosh-EFI/releases/download/latest/ASUS-VivoBook-X412DA-V4000DA-Ryzen-EFI.7z) · [Details](https://ocboot.com/asus-vivobook-x412da-v4000da-efi/)
-- **ASUS VivoBook X513UA** — [EFI Download](https://github.com/ocboot/ASUS-VivoBook-AMD-Hackintosh-EFI/releases/download/latest/ASUS-VivoBook-X513UA-EFI.7z) · [Details](https://ocboot.com/asus-vivobook-x513ua-efi/)
+- **ASUS VivoBook 16X M1603QA** — [EFI Download](https://github.com/ocboot/ASUS-VivoBook-AMD-Hackintosh-EFI/releases/download/latest/ASUS-VivoBook-16X-M1603QA-EFI.7z) · [Details](https://ocboot.com/asus-vivobook-16x-m1603qa-hackintosh-efi/)
+- **ASUS VivoBook M413IA** — [EFI Download](https://github.com/ocboot/ASUS-VivoBook-AMD-Hackintosh-EFI/releases/download/latest/ASUS-VivoBook-M413IA-EFI.7z) · [Details](https://ocboot.com/asus-vivobook-m413ia-hackintosh-efi/)
+- **ASUS VivoBook Pro 14X M7400QC** — [EFI Download](https://github.com/ocboot/ASUS-VivoBook-AMD-Hackintosh-EFI/releases/download/latest/ASUS-VivoBook-Pro-14X-M7400QC-EFI.7z) · [Details](https://ocboot.com/asus-vivobook-pro-14x-m7400qc-hackintosh-efi/)
+- **ASUS VivoBook X412DA V4000DA Ryzen** — [EFI Download](https://github.com/ocboot/ASUS-VivoBook-AMD-Hackintosh-EFI/releases/download/latest/ASUS-VivoBook-X412DA-V4000DA-Ryzen-EFI.7z) · [Details](https://ocboot.com/asus-vivobook-x412da-v4000da-hackintosh-efi/)
+- **ASUS VivoBook X513UA** — [EFI Download](https://github.com/ocboot/ASUS-VivoBook-AMD-Hackintosh-EFI/releases/download/latest/ASUS-VivoBook-X513UA-EFI.7z) · [Details](https://ocboot.com/asus-vivobook-x513ua-hackintosh-efi/)
 
 ## Installation Guide
 
